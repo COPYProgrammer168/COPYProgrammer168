@@ -60,8 +60,8 @@
 <img src="header/header-reach-me.svg" width="100%" alt="reach me" />
 
 <p align="left">
-  <a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/TELEGRAM-f97316?style=for-the-badge&logo=telegram&logoColor=000000" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/EMAIL-fbbf24?style=for-the-badge&logo=gmail&logoColor=000000" /></a>
+  <a href="https://t.me/@vichhika_kry"><img src="https://img.shields.io/badge/TELEGRAM-f97316?style=for-the-badge&logo=telegram&logoColor=000000" /></a>
+  <a href="mailto:vichhika.kry@gmail.com"><img src="https://img.shields.io/badge/EMAIL-fbbf24?style=for-the-badge&logo=gmail&logoColor=000000" /></a>
 </p>
 
 <img src="header/divider.svg" width="100%" alt="" />
